@@ -33,6 +33,12 @@ export interface Proyecto {
      * Si no hay imágenes se genera una portada con degradado.
      */
     imagenes?: string[];
+    /**
+     * Ajuste visual de las capturas:
+     * - "cover" (por defecto): ideal para capturas horizontales de escritorio/web.
+     * - "contain": ideal para capturas verticales de aplicaciones móviles.
+     */
+    ajusteImagen?: "cover" | "contain";
     /** URL del repositorio en GitHub. */
     repositorio?: string;
     /** URL del proyecto desplegado. */
