@@ -4,7 +4,6 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import Github from "@/components/icons/github";
 import { CategoriaProyecto, Proyecto } from "@/interfaces/proyecto";
-import { filtros } from "@/data/proyectos";
 
 /** Degradados de portada por categoría (misma paleta fucsia / rosa del sitio). */
 const portadaPorCategoria: Record<CategoriaProyecto, string> = {
@@ -15,9 +14,6 @@ const portadaPorCategoria: Record<CategoriaProyecto, string> = {
     movil: "from-rose-500 to-fuchsia-500",
     sistemas: "from-indigo-500 to-purple-600",
 };
-
-const etiquetaCategoria = (id: CategoriaProyecto) =>
-    filtros.find((f) => f.id === id)?.label ?? id;
 
 const iniciales = (titulo: string) =>
     titulo
@@ -41,8 +37,6 @@ const ProyectoCard = ({ proyecto }: ProyectoCardProps) => {
         ajusteImagen,
         repositorio,
         demo,
-        destacado,
-        anio,
     } = proyecto;
     const degradado = portadaPorCategoria[categorias[0]] ?? portadaPorCategoria.estatico;
     const esContain = ajusteImagen === "contain";
@@ -179,43 +173,10 @@ const ProyectoCard = ({ proyecto }: ProyectoCardProps) => {
                                 </span>
                             </div>
                         )}
-
-                        <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-start justify-between p-3">
-                            {destacado ? (
-                                <span className="rounded-full bg-black/45 backdrop-blur-md px-3 py-1 text-xs font-semibold text-white ring-1 ring-white/30">
-                                    ★ Destacado
-                                </span>
-                            ) : (
-                                <span />
-                            )}
-                            <div className="flex gap-2">
-                                {hayVarias && (
-                                    <span className="rounded-full bg-black/45 backdrop-blur-md px-3 py-1 text-xs font-medium text-white ring-1 ring-white/30">
-                                        {indice + 1}/{imagenes.length}
-                                    </span>
-                                )}
-                                {anio && (
-                                    <span className="rounded-full bg-black/45 backdrop-blur-md px-3 py-1 text-xs font-medium text-white ring-1 ring-white/30">
-                                        {anio}
-                                    </span>
-                                )}
-                            </div>
-                        </div>
                     </div>
 
                     {/* Contenido */}
                     <div className="flex flex-1 flex-col gap-4 p-5 sm:p-6">
-                        <div className="flex flex-wrap gap-2">
-                            {categorias.map((cat) => (
-                                <span
-                                    key={cat}
-                                    className="text-[11px] font-semibold uppercase tracking-widest text-fuchsia-600 dark:text-fuchsia-400"
-                                >
-                                    {etiquetaCategoria(cat)}
-                                </span>
-                            ))}
-                        </div>
-
                         <h3 className="text-xl font-bold leading-snug transition-colors duration-300 group-hover:text-fuchsia-600 dark:group-hover:text-fuchsia-400">
                             {titulo}
                         </h3>
