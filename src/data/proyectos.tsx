@@ -74,7 +74,7 @@ export const proyectos: Proyecto[] = [
         anio: 2025,
         ajusteImagen: "cover",
         imagenes: [
-            "/image/proyectos/gym-app/01-dashboard.png",
+            "/image/proyectos/gym-app/01-dashboard-v2.png",
             "/image/proyectos/gym-app/02-busqueda-rapida.png",
             "/image/proyectos/gym-app/03-checkin-entrada.png",
             "/image/proyectos/gym-app/04-checkin-denegado.png",
