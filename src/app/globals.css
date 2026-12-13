@@ -50,9 +50,9 @@
   --color-on-accent: var(--on-accent);
   --color-ok: var(--ok);
 
-  --font-display: var(--font-heading), "Segoe UI", system-ui, sans-serif;
-  --font-sans: var(--font-archivo), "Segoe UI", system-ui, sans-serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, "Cascadia Mono", monospace;
+  --font-display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-sans: "Archivo", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Mono", monospace;
 }
 
 @layer base {
@@ -84,7 +84,7 @@
 
 @layer components {
   .font-display {
-    font-family: var(--font-heading), var(--font-sans);
+    font-family: var(--font-display);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.02;
