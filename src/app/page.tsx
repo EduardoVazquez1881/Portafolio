@@ -99,7 +99,7 @@ const Page = () => {
         {/* ============ INICIO ============ */}
         <section
           id="inicio"
-          className="min-h-[calc(100svh-4rem)] flex items-center py-12 scroll-mt-16 snap-start"
+          className="section-screen flex items-center py-8 scroll-mt-16 snap-start"
         >
           <div className="w-full grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
             <div className="md:col-span-7 flex flex-col">
@@ -111,16 +111,16 @@ const Page = () => {
                 text="Desarrollador Backend & Full-Stack"
                 speed={85}
                 as="p"
-                className="mt-6 text-[18px] sm:text-[20px] font-semibold text-ink min-h-[1.6em] flex items-center"
+                className="mt-8 text-[18px] sm:text-[20px] font-semibold text-ink min-h-[1.6em] flex items-center"
               />
 
-              <p className="mt-7 max-w-xl text-[16px] leading-relaxed text-ink-2">
+              <p className="mt-8 max-w-xl text-[16px] leading-relaxed text-ink-2">
                 Ingeniero en Sistemas Computacionales con especialidad en Desarrollo de Software.
                 Enfocado en arquitectura backend, persistencia de datos y aplicaciones web, móviles
                 y de escritorio.
               </p>
 
-              <div className="mt-10 flex flex-wrap items-center gap-3">
+              <div className="mt-12 flex flex-wrap items-center gap-3">
                 <button type="button" onClick={descargarCV} className="btn btn-primary">
                   Descargar CV
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
@@ -176,7 +176,7 @@ const Page = () => {
         {/* ============ STACK ============ */}
         <section
           id="stack"
-          className="min-h-[calc(100svh-4rem)] flex flex-col justify-center py-12 scroll-mt-16 snap-start"
+          className="section-screen flex flex-col justify-center py-10 scroll-mt-16 snap-start"
         >
           <div className="pb-5 mb-8 border-b border-line-strong">
             <h2 className="font-display text-[40px] sm:text-[52px] text-ink">Stack técnico</h2>
@@ -204,7 +204,7 @@ const Page = () => {
         {/* ============ PROYECTOS ============ */}
         <section
           id="proyectos"
-          className="min-h-[calc(100svh-4rem)] py-12 scroll-mt-16 snap-start"
+          className="section-screen py-10 scroll-mt-16 snap-start"
         >
           <Proyectos />
         </section>
@@ -212,7 +212,7 @@ const Page = () => {
         {/* ============ SOBRE MÍ ============ */}
         <section
           id="sobre-mi"
-          className="min-h-[calc(100svh-4rem)] flex flex-col justify-center py-12 scroll-mt-16 snap-start"
+          className="section-screen flex flex-col justify-center py-10 scroll-mt-16 snap-start"
         >
           <div className="pb-5 mb-8 border-b border-line-strong">
             <h2 className="font-display text-[40px] sm:text-[52px] text-ink">Sobre mí</h2>
@@ -262,7 +262,7 @@ const Page = () => {
         {/* ============ CONTACTO ============ */}
         <section
           id="contacto"
-          className="min-h-[calc(100svh-8.5rem)] flex flex-col justify-center py-12 scroll-mt-16 snap-start"
+          className="section-screen-last flex flex-col justify-center py-10 scroll-mt-16 snap-start"
         >
           <div className="pb-5 mb-8 border-b border-line-strong">
             <h2 className="font-display text-[40px] sm:text-[52px] text-ink">Contacto</h2>

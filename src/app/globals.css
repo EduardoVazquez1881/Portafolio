@@ -57,20 +57,22 @@
 
 @layer base {
   html {
+    --ui-zoom: 1;
     scroll-behavior: smooth;
     scroll-padding-top: 4rem;
     scroll-snap-type: y proximity;
+    zoom: var(--ui-zoom);
   }
 
   @media (min-width: 1024px) {
     html {
-      zoom: 1.1;
+      --ui-zoom: 1.06;
     }
   }
 
   @media (min-width: 1280px) {
     html {
-      zoom: 1.22;
+      --ui-zoom: 1.14;
     }
   }
 
@@ -113,6 +115,14 @@
 
   .num {
     font-variant-numeric: tabular-nums;
+  }
+
+  .section-screen {
+    min-height: calc(100svh / var(--ui-zoom) - 4rem);
+  }
+
+  .section-screen-last {
+    min-height: calc(100svh / var(--ui-zoom) - 8.5rem);
   }
 
   .panel {
