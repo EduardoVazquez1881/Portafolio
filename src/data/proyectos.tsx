@@ -24,6 +24,17 @@ export const filtros: FiltroProyecto[] = [
  */
 export const proyectos: Proyecto[] = [
     {
+        id: "tijuana-sin-barreras",
+        titulo: "Tijuana Sin Barreras",
+        descripcion:
+            "Plataforma ciudadana de accesibilidad urbana (3er lugar en Hackathon GDG Tijuana, +30 equipos). Permite reportar obstáculos en tiempo real con clasificación asistida por IA, mapas interactivos, rastreo GPS y cálculo de rutas accesibles.",
+        categorias: ["fullstack", "frontend", "backend"],
+        tecnologias: ["React", "TypeScript", "Flask", "Python", "Firebase", "Leaflet", "Gemini Vision"],
+        repositorio: "https://github.com/MoralesBilli/Hackfox26",
+        destacado: true,
+        anio: 2026,
+    },
+    {
         id: "scraper-job",
         titulo: "JobHunter AI",
         descripcion:
@@ -116,24 +127,5 @@ export const proyectos: Proyecto[] = [
         tecnologias: ["C++", "Ensamblador x86", "NASM"],
         repositorio: `${GITHUB}/compilador`,
         anio: 2025,
-    },
-    {
-        id: "reposteria-js",
-        titulo: "Repostería JS",
-        descripcion:
-            "Sitio web para una repostería con catálogo de productos y diseño adaptable a cualquier dispositivo.",
-        categorias: ["estatico", "frontend"],
-        tecnologias: ["TypeScript", "CSS"],
-        repositorio: `${GITHUB}/Reposteriajs`,
-        demo: "https://reposteriajs.vercel.app",
-    },
-    {
-        id: "bot-twitch",
-        titulo: "Bot de Twitch",
-        descripcion:
-            "Bot para canales de Twitch que responde a comandos e interactúa con el chat en tiempo real.",
-        categorias: ["backend"],
-        tecnologias: ["JavaScript", "Node.js"],
-        repositorio: `${GITHUB}/bot_twitch`,
     },
 ];

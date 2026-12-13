@@ -72,19 +72,13 @@ const Typewriter: React.FC<TypewriterProps> = ({
   // speed → para ajustar velocidad
   // isDeleting → para alternar entre escribir y borrar
 
-  // 🔹 Renderizado del componente
   return (
-    <Tag className={`font-mono text-3xl ${className}`}>
-      {/* Texto que se va escribiendo */}
-      {displayedText}
-
-      {/* Cursor parpadeante */}
+    <Tag className={className}>
+      <span>{displayedText}</span>
       {showCursor && (
         <span
-          className={`
-            inline-block w-0.5 h-6 bg-white ml-1
-            animate-pulse
-          `}
+          aria-hidden="true"
+          className="inline-block w-[2px] h-[1em] bg-accent ml-1 align-middle animate-pulse"
         />
       )}
     </Tag>
